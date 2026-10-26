@@ -1,0 +1,1 @@
+The server-prep wiki is being set up. The full pages are published from the wiki/ folder of the repository.
